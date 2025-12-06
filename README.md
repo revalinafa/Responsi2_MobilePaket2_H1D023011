@@ -9,7 +9,14 @@
 ## **NIM : H1D023011**
 ## **Shift Awal (KRS) : D**
 ## **Shift Akhir : B**
-> 
+--- 
+## VIDEO DEMO
+
+
+https://github.com/user-attachments/assets/1175afaf-0bc1-4713-af5a-ed64cc65e21a
+
+
+
 ## 📋 Daftar Isi
 
 - [🌟 Fitur Utama](#-fitur-utama)
